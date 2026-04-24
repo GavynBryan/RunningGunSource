@@ -1,0 +1,128 @@
+[
+{
+  "directory": "/home/gavyn/projects/RunningGunSource/build",
+  "command": "/usr/bin/c++ -I/home/gavyn/projects/RunningGunSource/include -g -std=c++17 -Wall -Wextra -o CMakeFiles/RunningGun.dir/src/core/main.cpp.o -c /home/gavyn/projects/RunningGunSource/src/core/main.cpp",
+  "file": "/home/gavyn/projects/RunningGunSource/src/core/main.cpp",
+  "output": "CMakeFiles/RunningGun.dir/src/core/main.cpp.o"
+},
+{
+  "directory": "/home/gavyn/projects/RunningGunSource/build",
+  "command": "/usr/bin/c++ -I/home/gavyn/projects/RunningGunSource/include -g -std=c++17 -Wall -Wextra -o CMakeFiles/RunningGun.dir/src/core/Animation.cpp.o -c /home/gavyn/projects/RunningGunSource/src/core/Animation.cpp",
+  "file": "/home/gavyn/projects/RunningGunSource/src/core/Animation.cpp",
+  "output": "CMakeFiles/RunningGun.dir/src/core/Animation.cpp.o"
+},
+{
+  "directory": "/home/gavyn/projects/RunningGunSource/build",
+  "command": "/usr/bin/c++ -I/home/gavyn/projects/RunningGunSource/include -g -std=c++17 -Wall -Wextra -o CMakeFiles/RunningGun.dir/src/core/AnimationListener.cpp.o -c /home/gavyn/projects/RunningGunSource/src/core/AnimationListener.cpp",
+  "file": "/home/gavyn/projects/RunningGunSource/src/core/AnimationListener.cpp",
+  "output": "CMakeFiles/RunningGun.dir/src/core/AnimationListener.cpp.o"
+},
+{
+  "directory": "/home/gavyn/projects/RunningGunSource/build",
+  "command": "/usr/bin/c++ -I/home/gavyn/projects/RunningGunSource/include -g -std=c++17 -Wall -Wextra -o CMakeFiles/RunningGun.dir/src/core/Component.cpp.o -c /home/gavyn/projects/RunningGunSource/src/core/Component.cpp",
+  "file": "/home/gavyn/projects/RunningGunSource/src/core/Component.cpp",
+  "output": "CMakeFiles/RunningGun.dir/src/core/Component.cpp.o"
+},
+{
+  "directory": "/home/gavyn/projects/RunningGunSource/build",
+  "command": "/usr/bin/c++ -I/home/gavyn/projects/RunningGunSource/include -g -std=c++17 -Wall -Wextra -o CMakeFiles/RunningGun.dir/src/core/Entity.cpp.o -c /home/gavyn/projects/RunningGunSource/src/core/Entity.cpp",
+  "file": "/home/gavyn/projects/RunningGunSource/src/core/Entity.cpp",
+  "output": "CMakeFiles/RunningGun.dir/src/core/Entity.cpp.o"
+},
+{
+  "directory": "/home/gavyn/projects/RunningGunSource/build",
+  "command": "/usr/bin/c++ -I/home/gavyn/projects/RunningGunSource/include -g -std=c++17 -Wall -Wextra -o CMakeFiles/RunningGun.dir/src/core/Game.cpp.o -c /home/gavyn/projects/RunningGunSource/src/core/Game.cpp",
+  "file": "/home/gavyn/projects/RunningGunSource/src/core/Game.cpp",
+  "output": "CMakeFiles/RunningGun.dir/src/core/Game.cpp.o"
+},
+{
+  "directory": "/home/gavyn/projects/RunningGunSource/build",
+  "command": "/usr/bin/c++ -I/home/gavyn/projects/RunningGunSource/include -g -std=c++17 -Wall -Wextra -o CMakeFiles/RunningGun.dir/src/core/ObjectPool.cpp.o -c /home/gavyn/projects/RunningGunSource/src/core/ObjectPool.cpp",
+  "file": "/home/gavyn/projects/RunningGunSource/src/core/ObjectPool.cpp",
+  "output": "CMakeFiles/RunningGun.dir/src/core/ObjectPool.cpp.o"
+},
+{
+  "directory": "/home/gavyn/projects/RunningGunSource/build",
+  "command": "/usr/bin/c++ -I/home/gavyn/projects/RunningGunSource/include -g -std=c++17 -Wall -Wextra -o CMakeFiles/RunningGun.dir/src/core/sEnvironment.cpp.o -c /home/gavyn/projects/RunningGunSource/src/core/sEnvironment.cpp",
+  "file": "/home/gavyn/projects/RunningGunSource/src/core/sEnvironment.cpp",
+  "output": "CMakeFiles/RunningGun.dir/src/core/sEnvironment.cpp.o"
+},
+{
+  "directory": "/home/gavyn/projects/RunningGunSource/build",
+  "command": "/usr/bin/c++ -I/home/gavyn/projects/RunningGunSource/include -g -std=c++17 -Wall -Wextra -o CMakeFiles/RunningGun.dir/src/core/State.cpp.o -c /home/gavyn/projects/RunningGunSource/src/core/State.cpp",
+  "file": "/home/gavyn/projects/RunningGunSource/src/core/State.cpp",
+  "output": "CMakeFiles/RunningGun.dir/src/core/State.cpp.o"
+},
+{
+  "directory": "/home/gavyn/projects/RunningGunSource/build",
+  "command": "/usr/bin/c++ -I/home/gavyn/projects/RunningGunSource/include -g -std=c++17 -Wall -Wextra -o CMakeFiles/RunningGun.dir/src/core/World.cpp.o -c /home/gavyn/projects/RunningGunSource/src/core/World.cpp",
+  "file": "/home/gavyn/projects/RunningGunSource/src/core/World.cpp",
+  "output": "CMakeFiles/RunningGun.dir/src/core/World.cpp.o"
+},
+{
+  "directory": "/home/gavyn/projects/RunningGunSource/build",
+  "command": "/usr/bin/c++ -I/home/gavyn/projects/RunningGunSource/include -g -std=c++17 -Wall -Wextra -o CMakeFiles/RunningGun.dir/src/BullComponent.cpp.o -c /home/gavyn/projects/RunningGunSource/src/BullComponent.cpp",
+  "file": "/home/gavyn/projects/RunningGunSource/src/BullComponent.cpp",
+  "output": "CMakeFiles/RunningGun.dir/src/BullComponent.cpp.o"
+},
+{
+  "directory": "/home/gavyn/projects/RunningGunSource/build",
+  "command": "/usr/bin/c++ -I/home/gavyn/projects/RunningGunSource/include -g -std=c++17 -Wall -Wextra -o CMakeFiles/RunningGun.dir/src/BullStates.cpp.o -c /home/gavyn/projects/RunningGunSource/src/BullStates.cpp",
+  "file": "/home/gavyn/projects/RunningGunSource/src/BullStates.cpp",
+  "output": "CMakeFiles/RunningGun.dir/src/BullStates.cpp.o"
+},
+{
+  "directory": "/home/gavyn/projects/RunningGunSource/build",
+  "command": "/usr/bin/c++ -I/home/gavyn/projects/RunningGunSource/include -g -std=c++17 -Wall -Wextra -o CMakeFiles/RunningGun.dir/src/DustComponent.cpp.o -c /home/gavyn/projects/RunningGunSource/src/DustComponent.cpp",
+  "file": "/home/gavyn/projects/RunningGunSource/src/DustComponent.cpp",
+  "output": "CMakeFiles/RunningGun.dir/src/DustComponent.cpp.o"
+},
+{
+  "directory": "/home/gavyn/projects/RunningGunSource/build",
+  "command": "/usr/bin/c++ -I/home/gavyn/projects/RunningGunSource/include -g -std=c++17 -Wall -Wextra -o CMakeFiles/RunningGun.dir/src/PatrolAIComponent.cpp.o -c /home/gavyn/projects/RunningGunSource/src/PatrolAIComponent.cpp",
+  "file": "/home/gavyn/projects/RunningGunSource/src/PatrolAIComponent.cpp",
+  "output": "CMakeFiles/RunningGun.dir/src/PatrolAIComponent.cpp.o"
+},
+{
+  "directory": "/home/gavyn/projects/RunningGunSource/build",
+  "command": "/usr/bin/c++ -I/home/gavyn/projects/RunningGunSource/include -g -std=c++17 -Wall -Wextra -o CMakeFiles/RunningGun.dir/src/PhysicsComponent.cpp.o -c /home/gavyn/projects/RunningGunSource/src/PhysicsComponent.cpp",
+  "file": "/home/gavyn/projects/RunningGunSource/src/PhysicsComponent.cpp",
+  "output": "CMakeFiles/RunningGun.dir/src/PhysicsComponent.cpp.o"
+},
+{
+  "directory": "/home/gavyn/projects/RunningGunSource/build",
+  "command": "/usr/bin/c++ -I/home/gavyn/projects/RunningGunSource/include -g -std=c++17 -Wall -Wextra -o CMakeFiles/RunningGun.dir/src/PlayerComponent.cpp.o -c /home/gavyn/projects/RunningGunSource/src/PlayerComponent.cpp",
+  "file": "/home/gavyn/projects/RunningGunSource/src/PlayerComponent.cpp",
+  "output": "CMakeFiles/RunningGun.dir/src/PlayerComponent.cpp.o"
+},
+{
+  "directory": "/home/gavyn/projects/RunningGunSource/build",
+  "command": "/usr/bin/c++ -I/home/gavyn/projects/RunningGunSource/include -g -std=c++17 -Wall -Wextra -o CMakeFiles/RunningGun.dir/src/PlayerStates.cpp.o -c /home/gavyn/projects/RunningGunSource/src/PlayerStates.cpp",
+  "file": "/home/gavyn/projects/RunningGunSource/src/PlayerStates.cpp",
+  "output": "CMakeFiles/RunningGun.dir/src/PlayerStates.cpp.o"
+},
+{
+  "directory": "/home/gavyn/projects/RunningGunSource/build",
+  "command": "/usr/bin/c++ -I/home/gavyn/projects/RunningGunSource/include -g -std=c++17 -Wall -Wextra -o CMakeFiles/RunningGun.dir/src/ProjectileComponent.cpp.o -c /home/gavyn/projects/RunningGunSource/src/ProjectileComponent.cpp",
+  "file": "/home/gavyn/projects/RunningGunSource/src/ProjectileComponent.cpp",
+  "output": "CMakeFiles/RunningGun.dir/src/ProjectileComponent.cpp.o"
+},
+{
+  "directory": "/home/gavyn/projects/RunningGunSource/build",
+  "command": "/usr/bin/c++ -I/home/gavyn/projects/RunningGunSource/include -g -std=c++17 -Wall -Wextra -o CMakeFiles/RunningGun.dir/src/sLocator.cpp.o -c /home/gavyn/projects/RunningGunSource/src/sLocator.cpp",
+  "file": "/home/gavyn/projects/RunningGunSource/src/sLocator.cpp",
+  "output": "CMakeFiles/RunningGun.dir/src/sLocator.cpp.o"
+},
+{
+  "directory": "/home/gavyn/projects/RunningGunSource/build",
+  "command": "/usr/bin/c++ -I/home/gavyn/projects/RunningGunSource/include -g -std=c++17 -Wall -Wextra -o CMakeFiles/RunningGun.dir/src/sPhysics.cpp.o -c /home/gavyn/projects/RunningGunSource/src/sPhysics.cpp",
+  "file": "/home/gavyn/projects/RunningGunSource/src/sPhysics.cpp",
+  "output": "CMakeFiles/RunningGun.dir/src/sPhysics.cpp.o"
+},
+{
+  "directory": "/home/gavyn/projects/RunningGunSource/build",
+  "command": "/usr/bin/c++ -I/home/gavyn/projects/RunningGunSource/include -g -std=c++17 -Wall -Wextra -o CMakeFiles/RunningGun.dir/src/sPrefabs.cpp.o -c /home/gavyn/projects/RunningGunSource/src/sPrefabs.cpp",
+  "file": "/home/gavyn/projects/RunningGunSource/src/sPrefabs.cpp",
+  "output": "CMakeFiles/RunningGun.dir/src/sPrefabs.cpp.o"
+}
+]
