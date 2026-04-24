@@ -3,6 +3,7 @@
 #include <iostream>
 
 AnimationListener::AnimationListener()
+	: mCurrentAnimation(nullptr), mNextAnimation(nullptr)
 {
 	animClock.restart();
 }

@@ -1,3 +1,0 @@
-/home/gavyn/projects/RunningGunSource/build/CMakeFiles/RunningGun.dir
-/home/gavyn/projects/RunningGunSource/build/CMakeFiles/edit_cache.dir
-/home/gavyn/projects/RunningGunSource/build/CMakeFiles/rebuild_cache.dir
