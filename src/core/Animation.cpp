@@ -3,24 +3,24 @@
 
 
 Animation::Animation(int _index, sf::Vector2f _size, int _frames, bool _loop)
-	:frameIndex(_index),
-	frameSize(_size),
+	:frameSize(_size),
 	numFrames(_frames),
+	frameIndex(_index),
+	currentFrame(0),
 	loop(_loop),
-	finished(false),
 	priority(false),
-	currentFrame(0)
+	finished(false)
 {
 }
 
 Animation::Animation(int _index, sf::Vector2f _size, int _frames, bool _loop, bool _priority)
-	:frameIndex(_index),
-	frameSize(_size),
+	:frameSize(_size),
 	numFrames(_frames),
+	frameIndex(_index),
+	currentFrame(0),
 	loop(_loop),
-	finished(false),
 	priority(_priority),
-	currentFrame(0)
+	finished(false)
 {
 }
 

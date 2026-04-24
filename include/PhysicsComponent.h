@@ -14,6 +14,6 @@ public:
 	void update();
 	void postUpdate();
 
-	void onCollide(Entity& _other);
+	void onCollide(Entity&);
 };
 

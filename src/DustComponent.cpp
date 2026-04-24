@@ -3,7 +3,8 @@
 
 
 DustComponent::DustComponent(Entity& _entity, float _speed)
-	:Component(_entity)
+	:Component(_entity),
+	speed(_speed)
 {
 }
 

@@ -5,11 +5,11 @@
 
 BullComponent::BullComponent(Entity& _entity)
 	:Component(_entity),
+	lives(45),
+	isMarkedForDeath(false),
 	offset1(0,32),
 	offset2(0,55),
-	projectileOffset(offset1),
-	lives(45),
-	isMarkedForDeath(false)
+	projectileOffset(offset1)
 {
 	std::unique_ptr<BullDefaultState> _defaultState(new BullDefaultState(*this));
 

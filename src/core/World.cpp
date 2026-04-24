@@ -10,13 +10,13 @@ World::World(sf::RenderWindow& _window)
 	:mWindow(_window),
 	renderView(mWindow.getDefaultView()),
 	resetFlag(false),
+	statusText(),
 	mObjectPool(new ObjectPool()),
 	spawnScorpion1Interval(10.0f),
 	lastSpawn1Time(0),
 	spawnScorpion2Interval(11.0f),
 	lastSpawn2Time(0),
-	win(false),
-	statusText()
+	win(false)
 {
 
 }
@@ -87,7 +87,7 @@ void World::buildScene()
 	statusText.setStyle(sf::Text::Regular);
 }
 
-void World::handleCollisions(CollisionPair pairs)
+void World::handleCollisions(CollisionPair)
 {
 
 }

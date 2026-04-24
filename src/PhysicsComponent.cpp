@@ -36,7 +36,7 @@ void PhysicsComponent::postUpdate()
 	mEntity.setPosition(position);
 }
 
-void PhysicsComponent::onCollide(Entity& _other)
+void PhysicsComponent::onCollide(Entity&)
 {
 
 }

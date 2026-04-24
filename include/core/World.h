@@ -60,7 +60,7 @@ public:
 	void						init();
 	void						buildScene();
 
-	void						handleCollisions(CollisionPair pairs);
+	void						handleCollisions(CollisionPair);
 
 	void						start(); //post-init function
 	void						update();

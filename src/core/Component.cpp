@@ -28,7 +28,7 @@ void Component::postUpdate()
 
 }
 
-void Component::onCollide(Entity& _other)
+void Component::onCollide(Entity&)
 {
 
 }

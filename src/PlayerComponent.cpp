@@ -7,8 +7,8 @@
 
 PlayerComponent::PlayerComponent(Entity& _entity)
 	:Component(_entity),
-	playerSpeed(350),
 	lives(5),
+	playerSpeed(350),
 	bulletOffset(32, 18)
 {
 	//initialize states

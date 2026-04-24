@@ -8,11 +8,11 @@ protected:
 	bool		active;
 public:
 	Component(Entity& _entity);
-	~Component();
+	virtual ~Component();
 
 	virtual void	start();
 	virtual void	update();
 	virtual void	postUpdate();
-	virtual void	onCollide(Entity& _other);
+	virtual void	onCollide(Entity&);
 };
 

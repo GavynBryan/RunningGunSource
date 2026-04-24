@@ -3,8 +3,8 @@
 
 Game::Game()
 	:mWindow(sf::VideoMode(800, 600), "Running Gun"),
-	mWorld(mWindow),
-	quit(false)
+	quit(false),
+	mWorld(mWindow)
 {
 	std::unique_ptr<ResourceHandler<sf::Texture>>	_TextureHandler(new ResourceHandler<sf::Texture>());
 	std::unique_ptr<sPhysics>						_PhysicsManager(new sPhysics());
